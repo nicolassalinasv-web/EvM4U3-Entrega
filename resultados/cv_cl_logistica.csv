@@ -1,0 +1,9 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'logisticregression__C': 0.01, 'logisticregression__class_weight': None}",0.0,0.0,8
+"{'logisticregression__C': 0.01, 'logisticregression__class_weight': 'balanced'}",0.7117710382796589,0.07798486852186998,1
+"{'logisticregression__C': 0.1, 'logisticregression__class_weight': None}",0.5727956254272044,0.10827378358805813,7
+"{'logisticregression__C': 0.1, 'logisticregression__class_weight': 'balanced'}",0.7117710382796589,0.07798486852186998,1
+"{'logisticregression__C': 1.0, 'logisticregression__class_weight': None}",0.6398221343873518,0.08707294353393982,6
+"{'logisticregression__C': 1.0, 'logisticregression__class_weight': 'balanced'}",0.7054491991991992,0.0748944908021128,3
+"{'logisticregression__C': 10.0, 'logisticregression__class_weight': None}",0.66699604743083,0.04688211922638916,5
+"{'logisticregression__C': 10.0, 'logisticregression__class_weight': 'balanced'}",0.7054491991991992,0.0748944908021128,3

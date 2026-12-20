@@ -1,9 +1,22 @@
-# Evaluación sumativa del Módulo 4, Unidad 3
+# Desarrollo de la evaluación sumativa del Módulo 4, Unidad 3
 
-Nicolás Salinas · Diplomado en Inteligencia Artificial y Machine Learning · INACAP
+Este repositorio reúne el desarrollo reproducible del caso didáctico SIAE-ML con datos sintéticos.
 
-- [Informe de evaluación en Word](INACAP_M4_U3_Informe_Evaluacion.docx)
-- [Presentación de defensa en PDF](INACAP_M4_U3_Presentacion_Defensa.pdf)
-- [Descargar la entrega completa con las evidencias](https://github.com/nicolassalinasv-web/EvM4U3-Entrega/raw/refs/heads/main/INACAP_M4_U3_Entrega_Completa.zip)
+| Archivo o carpeta | Contenido |
+| --- | --- |
+| [analisis_u3.py](analisis_u3.py) | Análisis exploratorio, regresión, clasificación, agrupamiento y detección de anomalías. |
+| [datos/](datos/) | Cuatro conjuntos de datos utilizados. |
+| [resultados/](resultados/) | Estadísticos exploratorios, configuraciones probadas, métricas y predicciones. |
+| [resultados/resumen.json](resultados/resumen.json) | Resultados consolidados, tamaños de muestra, semilla y versiones. |
 
-El ZIP reúne el informe, la presentación, el script Python, los datos sintéticos de SIAE-ML y los resultados de los experimentos de regresión, clasificación, agrupamiento y detección de anomalías. El archivo `LEEME.md` incluido explica cómo reproducir el análisis.
+## Ejecutar en VS Code
+
+Abre la carpeta del repositorio y ejecuta estos comandos en la terminal PowerShell de VS Code.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe analisis_u3.py
+```
+
+El script guarda los CSV, los gráficos PNG y el resumen JSON en `resultados/`. La ejecución original se realizó con Python 3.10.11 y semilla 42.

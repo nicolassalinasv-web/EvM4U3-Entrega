@@ -1,0 +1,7 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'randomforestclassifier__class_weight': None, 'randomforestclassifier__max_depth': 4}",0.693910533910534,0.10260971303571942,3
+"{'randomforestclassifier__class_weight': None, 'randomforestclassifier__max_depth': 8}",0.764244451200973,0.10124574863364375,2
+"{'randomforestclassifier__class_weight': None, 'randomforestclassifier__max_depth': None}",0.7721391880430781,0.0885683283447864,1
+"{'randomforestclassifier__class_weight': 'balanced', 'randomforestclassifier__max_depth': 4}",0.6698394198394199,0.1408323732427398,5
+"{'randomforestclassifier__class_weight': 'balanced', 'randomforestclassifier__max_depth': 8}",0.69253663003663,0.10457694030168013,4
+"{'randomforestclassifier__class_weight': 'balanced', 'randomforestclassifier__max_depth': None}",0.6685772751276183,0.10332063485031802,6

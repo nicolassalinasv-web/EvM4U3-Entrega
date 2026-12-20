@@ -1,0 +1,274 @@
+{
+  "semilla": 42,
+  "python": "3.10.11",
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "regresion": {
+    "eda": {
+      "archivo": "ventas.csv",
+      "filas": 240,
+      "variables": [
+        "publicidad_clp_miles",
+        "visitas",
+        "precio_miles"
+      ],
+      "objetivo": "ventas_unidades",
+      "faltantes": 0,
+      "duplicados_exactos": 0,
+      "extremos_iqr": {
+        "publicidad_clp_miles": 0,
+        "visitas": 0,
+        "precio_miles": 0
+      },
+      "distribucion": null,
+      "sha256": "e95d92e0681c7982961a2f7d12bf72eb287611f00ebdb38cd206f86e9dd9376b"
+    },
+    "n_train": 180,
+    "n_test": 60,
+    "winner": "Ridge",
+    "params": {
+      "ridge__alpha": 0.1
+    },
+    "correlaciones": {
+      "publicidad_clp_miles": 0.2862226390438767,
+      "visitas": 0.8555802941075076,
+      "precio_miles": -0.28192597216035165
+    },
+    "table": [
+      {
+        "modelo": "Media",
+        "rmse_cv": 328.99361100720733,
+        "mse": 109984.16972222223,
+        "rmse": 331.6386131351749,
+        "r2": -0.004833028913504345
+      },
+      {
+        "modelo": "Ridge",
+        "rmse_cv": 114.03290037506842,
+        "mse": 11213.555535753205,
+        "rmse": 105.89407696256295,
+        "r2": 0.8975511566588292
+      },
+      {
+        "modelo": "Bosque aleatorio",
+        "rmse_cv": 136.15940937659124,
+        "mse": 16648.78370783928,
+        "rmse": 129.03016588317354,
+        "r2": 0.8478940396320161
+      }
+    ]
+  },
+  "clasificacion": {
+    "eda": {
+      "archivo": "pedidos.csv",
+      "filas": 400,
+      "variables": [
+        "distancia",
+        "carga",
+        "demanda",
+        "trafico",
+        "clima"
+      ],
+      "objetivo": "retraso",
+      "faltantes": 0,
+      "duplicados_exactos": 0,
+      "extremos_iqr": {
+        "distancia": 5,
+        "carga": 1,
+        "demanda": 1,
+        "trafico": 0,
+        "clima": 4
+      },
+      "distribucion": {
+        "0": 327,
+        "1": 73
+      },
+      "sha256": "6be6b2826908b240ad36c8124ca49e3b825f196d09d8e14fe7a02e2cee5c47a0"
+    },
+    "n_train": 280,
+    "n_test": 120,
+    "n_test_pos": 22,
+    "winner": "Bosque aleatorio",
+    "params": {
+      "randomforestclassifier__class_weight": null,
+      "randomforestclassifier__max_depth": null
+    },
+    "table": [
+      {
+        "modelo": "Clase mayoritaria",
+        "f1_cv": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "tn": 98,
+        "fp": 0,
+        "fn": 22,
+        "tp": 0
+      },
+      {
+        "modelo": "Regresión logística",
+        "f1_cv": 0.7117710382796589,
+        "precision": 0.59375,
+        "recall": 0.8636363636363636,
+        "f1": 0.7037037037037037,
+        "roc_auc": 0.9197588126159556,
+        "tn": 85,
+        "fp": 13,
+        "fn": 3,
+        "tp": 19
+      },
+      {
+        "modelo": "Bosque aleatorio",
+        "f1_cv": 0.7721391880430781,
+        "precision": 0.9375,
+        "recall": 0.6818181818181818,
+        "f1": 0.7894736842105263,
+        "roc_auc": 0.9104823747680891,
+        "tn": 97,
+        "fp": 1,
+        "fn": 7,
+        "tp": 15
+      }
+    ]
+  },
+  "agrupamiento": {
+    "eda": {
+      "archivo": "clientes.csv",
+      "filas": 300,
+      "variables": [
+        "frecuencia_normalizada",
+        "gasto_normalizado"
+      ],
+      "objetivo": "segmento_referencia",
+      "faltantes": 0,
+      "duplicados_exactos": 0,
+      "extremos_iqr": {
+        "frecuencia_normalizada": 0,
+        "gasto_normalizado": 0
+      },
+      "distribucion": {
+        "0": 100,
+        "1": 100,
+        "2": 100
+      },
+      "sha256": "e12f091bd75a592aab7dedb041fa1b39f4b692369688c5f93ea6cc600f1b1d94"
+    },
+    "n_train": 180,
+    "n_val": 60,
+    "n_test": 60,
+    "table": [
+      {
+        "k": 2,
+        "silueta_validacion": 0.5471637853626902
+      },
+      {
+        "k": 3,
+        "silueta_validacion": 0.715647229842751
+      },
+      {
+        "k": 4,
+        "silueta_validacion": 0.6445371848240197
+      },
+      {
+        "k": 5,
+        "silueta_validacion": 0.5112733585239123
+      },
+      {
+        "k": 6,
+        "silueta_validacion": 0.3844630457963943
+      }
+    ],
+    "stats": {
+      "k": 3,
+      "silhouette": 0.6511651499037001,
+      "homogeneidad": 0.9396326334239439,
+      "completitud": 0.9403855231832898
+    },
+    "profiles": [
+      {
+        "grupo": 0,
+        "n": 22,
+        "frecuencia": -3.0421236612631577,
+        "gasto": -1.7571569201364752
+      },
+      {
+        "grupo": 1,
+        "n": 20,
+        "frecuencia": 4.907683066602035,
+        "gasto": -1.202081304484278
+      },
+      {
+        "grupo": 2,
+        "n": 18,
+        "frecuencia": 1.7255913188071368,
+        "gasto": 3.4132918261344187
+      }
+    ]
+  },
+  "anomalias": {
+    "eda": {
+      "archivo": "operaciones.csv",
+      "filas": 300,
+      "variables": [
+        "importe_relativo",
+        "frecuencia_relativa",
+        "horario_relativo"
+      ],
+      "objetivo": "anomalia_real",
+      "faltantes": 0,
+      "duplicados_exactos": 0,
+      "extremos_iqr": {
+        "importe_relativo": 31,
+        "frecuencia_relativa": 27,
+        "horario_relativo": 25
+      },
+      "distribucion": {
+        "0": 270,
+        "1": 30
+      },
+      "sha256": "3ae47d55e3067f5e8fbfbdbbf04828c07284dfde869351a89b3f11f1de360155"
+    },
+    "n_train": 180,
+    "n_val": 60,
+    "n_test": 60,
+    "table": [
+      {
+        "contaminacion": 0.025,
+        "f1_validacion": 0.5
+      },
+      {
+        "contaminacion": 0.05,
+        "f1_validacion": 0.5
+      },
+      {
+        "contaminacion": 0.075,
+        "f1_validacion": 0.8
+      },
+      {
+        "contaminacion": 0.1,
+        "f1_validacion": 0.9230769230769231
+      },
+      {
+        "contaminacion": 0.125,
+        "f1_validacion": 0.8571428571428571
+      },
+      {
+        "contaminacion": 0.15,
+        "f1_validacion": 0.7058823529411765
+      }
+    ],
+    "stats": {
+      "contaminacion": 0.1,
+      "deteccion": 1.0,
+      "fpr": 0.0,
+      "f1": 1.0,
+      "tn": 54,
+      "fp": 0,
+      "fn": 0,
+      "tp": 6
+    }
+  }
+}
